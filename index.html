@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Laura Cumple 7! | Invitación Mágica</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Pacifico&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Capas de Decoración Premium -->
+    <div class="noise-overlay"></div>
+    <div class="sparkle-overlay"></div>
+    
+    <!-- Overlay de Bienvenida (Cinemático) -->
+    <div id="intro-overlay" class="overlay">
+        <div class="overlay-video-bg">
+             <video autoplay muted loop playsinline class="bg-vid-blur">
+                <source src="WhatsApp Video 2026-04-26 at 9.31.34 PM.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="overlay-glass">
+            <div class="welcome-content">
+                <span class="pre-title">Estás Invitado a la Fiesta de</span>
+                <h2 class="main-title">Laura</h2>
+                <div class="age-badge">7 Años</div>
+                <button id="start-btn" class="magical-btn">
+                    <span>Entrar al Mundo Mágico</span>
+                    <i class="fas fa-magic"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="hidden">
+        
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="video-hero-wrapper">
+                <video id="intro-video" playsinline loop>
+                    <source src="WhatsApp Video 2026-04-26 at 9.31.34 PM.mp4" type="video/mp4">
+                </video>
+                <div class="hero-vignette"></div>
+            </div>
+            <div class="hero-text">
+                <h1 class="reveal-text">Laura</h1>
+                <p class="hero-subtitle">Mis 7 añitos mágicos</p>
+            </div>
+            <div class="scroll-indicator">
+                <span>Desliza para ver más</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section class="message card reveal">
+            <div class="card-inner">
+                <i class="fas fa-quote-left quote-icon"></i>
+                <p class="special-msg">
+                    "Hoy es un día para soñar, reír y celebrar que la vida es una aventura maravillosa."
+                </p>
+                <i class="fas fa-star sparkle-mini"></i>
+            </div>
+        </section>
+
+        <!-- Details Section -->
+        <section class="details grid-container">
+            <div class="detail-card card reveal" data-delay="1">
+                <div class="simple-calendar-icon">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span class="cal-date-small">30</span>
+                </div>
+                <h3>¿Cuándo?</h3>
+                <p class="primary-info">Sábado, 30 de Mayo</p>
+                <p class="secondary-info">Desde las 3:30 PM</p>
+                <button class="btn-calendar" onclick="window.open('https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cumple+de+Laura+7+años&dates=20260530T153000/20260530T193000&details=¡Celebremos+los+7+años+de+Laura!&location=Salón+Mis+Sueños')">
+                    <i class="far fa-calendar-plus"></i>
+                    <span>Agendar Evento</span>
+                </button>
+            </div>
+
+            <div class="detail-card card reveal" data-delay="2">
+                <div class="icon-wrap">
+                    <i class="fas fa-location-dot"></i>
+                </div>
+                <h3>¿Dónde?</h3>
+                <p class="primary-info">Salón "Mis Sueños"</p>
+                <p class="secondary-info">Calle de las Flores #123</p>
+                <a href="https://maps.google.com" target="_blank" class="btn-outline">
+                    <span>Ver Ubicación</span>
+                    <i class="fas fa-map-location-dot"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery card reveal">
+            <h3 class="section-title">Momentos Especiales</h3>
+            <div class="mosaic-gallery">
+                <div class="gallery-item large">
+                    <img src="laura_thumb.png" alt="Laura">
+                </div>
+                <div class="gallery-item">
+                    <img src="gallery_1.png" alt="Jardín Mágico">
+                </div>
+                <div class="gallery-item">
+                    <img src="gallery_2.png" alt="Globos Mágicos">
+                </div>
+            </div>
+        </section>
+
+        <!-- Dress Code & Gifts (Centered) -->
+        <section class="extra-details-row">
+            <div class="info-expanded card reveal centered">
+                <div class="info-header">
+                    <div class="icon-circle"><i class="fas fa-user-tie"></i></div>
+                    <h3>Código de Vestimenta</h3>
+                </div>
+                <div class="info-body">
+                    <p class="main-desc">Nos encantaría que nos acompañes luciendo un toque de color <strong>Púrpura o Lavanda</strong>.</p>
+                    <div class="dress-examples">
+                        <div class="example-item">
+                            <i class="fas fa-tshirt"></i>
+                            <span>Semiformal</span>
+                        </div>
+                        <div class="example-item">
+                            <i class="fas fa-star"></i>
+                            <span>Toque Morado</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-expanded card reveal centered">
+                <div class="info-header">
+                    <div class="icon-circle"><i class="fas fa-envelope-open-text"></i></div>
+                    <h3>Lluvia de Sobres</h3>
+                </div>
+                <div class="info-body">
+                    <p class="main-desc">Tu presencia es mi mayor regalo, pero si deseas tener un detalle, contaremos con <strong>Lluvia de Sobres</strong>.</p>
+                    <div class="gift-footer">
+                        <i class="fas fa-heart"></i>
+                        <span>¡Gracias por tu cariño!</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Countdown Section -->
+        <section class="countdown-section card reveal">
+            <h3>La magia comienza en...</h3>
+            <div id="timer" class="modern-timer">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <label>Días</label>
+                </div>
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <label>Hrs</label>
+                </div>
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <label>Min</label>
+                </div>
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <label>Seg</label>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP Section -->
+        <section class="rsvp reveal">
+            <div class="rsvp-content">
+                <h2>¿Nos acompañas?</h2>
+                <p>Por favor confirma tu asistencia antes del 20 de mayo</p>
+                <a href="https://wa.me/?text=Hola!%20Confirmo%20mi%20asistencia%20al%20cumple%20de%20Laura" class="btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>Confirmar por WhatsApp</span>
+                </a>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-line"></div>
+            <p>¡Te esperamos con el corazón abierto!</p>
+            <div class="footer-stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Music Control (Premium) -->
+    <div id="music-player" class="music-controller">
+        <button id="music-toggle" class="control-btn">
+            <div class="playing-bars">
+                <span></span><span></span><span></span><span></span>
+            </div>
+            <i class="fas fa-music"></i>
+        </button>
+        <audio id="bg-music" loop>
+            <source src="monume-lullaby-baby-sleep-music-509508.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
